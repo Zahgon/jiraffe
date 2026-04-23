@@ -12,10 +12,4 @@ class UnauthResolutions(ReconModule):
     description = "Resolution list accessible without authentication"
 
     def run(self):
-        r = self.client.get(f"{self.target}/rest/api/latest/resolution")
-
-        if r.status_code == 200 and '"name"' in r.text:
-            print(Style.GREEN("[+] Unauthenticated resolutions accessible"))
-            return True
-
-        return False
+        pass

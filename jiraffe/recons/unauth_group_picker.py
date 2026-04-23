@@ -12,12 +12,4 @@ class UnauthGroupPicker(ReconModule):
     description = "REST groupuserpicker endpoint accessible without authentication"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/api/latest/groupuserpicker"
-        )
-
-        if r.status_code == 200 and "authentication required" not in r.text.lower() and r.headers.get("Content-Type","").startswith("application/json"):
-            print(Style.GREEN("[+] Unauthenticated group picker accessible"))
-            return True
-
-        return False
+        pass

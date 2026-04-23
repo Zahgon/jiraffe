@@ -12,12 +12,4 @@ class UserRegistrationEnabled(ReconModule):
     description = "Unauthenticated user signup enabled"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/secure/Signup!default.jspa"
-        )
-
-        if r.status_code == 200 and "private" not in r.text.lower():
-            print(Style.GREEN("[+] User registration enabled"))
-            return True
-
-        return False
+        pass

@@ -12,12 +12,4 @@ class UnauthScreens(ReconModule):
     description = "Screens API accessible without authentication"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/api/latest/screens"
-        )
-
-        if r.status_code == 200 and '"screens"' in r.text:
-            print(Style.GREEN("[+] Unauthenticated screens accessible"))
-            return True
-
-        return False
+        pass

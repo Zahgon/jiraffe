@@ -12,12 +12,4 @@ class QueryComponentFields(ReconModule):
     description = "JQL field metadata exposed"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/secure/QueryComponent!Jql.jspa?jql="
-        )
-
-        if r.status_code == 200 and "searchers" in r.text:
-            print(Style.GREEN("[+] Query component fields disclosed"))
-            return True
-
-        return False
+        pass

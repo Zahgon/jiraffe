@@ -12,12 +12,4 @@ class UnauthDashboards(ReconModule):
     description = "Dashboard enumeration without authentication"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/api/latest/dashboard"
-        )
-
-        if r.status_code == 200 and '"dashboards"' in r.text:
-            print(Style.GREEN("[+] Unauthenticated dashboards accessible"))
-            return True
-
-        return False
+        pass

@@ -12,12 +12,4 @@ class UnauthGadgetConfig(ReconModule):
     description = "Gadget config directory accessible"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/config/1.0/directory"
-        )
-
-        if r.status_code == 200 and "jaxbDirectoryContents" in r.text:
-            print(Style.GREEN("[+] Unauthenticated gadget config accessible"))
-            return True
-
-        return False
+        pass

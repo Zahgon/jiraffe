@@ -12,12 +12,4 @@ class UnauthAdminMenu(ReconModule):
     description = "Admin menu REST endpoint accessible"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/menu/latest/admin"
-        )
-
-        if r.status_code == 200 and '"label"' in r.text and '"admin"' in r.text.lower():
-            print(Style.GREEN("[+] Unauthenticated admin menu accessible"))
-            return True
-
-        return False
+        pass

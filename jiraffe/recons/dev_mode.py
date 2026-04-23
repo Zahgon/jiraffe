@@ -12,10 +12,4 @@ class DevModeEnabled(ReconModule):
     description = "Jira running with dev mode enabled"
 
     def run(self):
-        r = self.client.get(self.target)
-
-        if '<meta name="ajs-dev-mode" content="true">' in r.text:
-            print(Style.GREEN("[+] Jira dev mode enabled"))
-            return True
-
-        return False
+        pass

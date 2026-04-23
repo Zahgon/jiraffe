@@ -18,12 +18,7 @@ class ReconModule(ABC):
         self.verbose = verbose
 
     def banner(self):
-        severity_color = color_severity(self.severity.value)
-        print(
-            f"{Style.YELLOW(f'[*] Running:')} "
-            f"{Style.RESET(self.name)} "
-            f"[{severity_color(self.severity.value):<8}]"
-        )
+        pass
 
     @abstractmethod
     def run(self) -> bool:

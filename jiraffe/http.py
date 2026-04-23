@@ -30,9 +30,4 @@ class HttpClient:
         )
 
     def post(self, url, **kwargs):
-        return self.session.post(
-            url,
-            verify=self.verify_ssl,
-            timeout=self.timeout,
-            **kwargs
-        )
+        pass

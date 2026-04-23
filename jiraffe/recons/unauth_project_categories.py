@@ -12,12 +12,4 @@ class UnauthProjectCategories(ReconModule):
     description = "Project categories accessible without authentication"
 
     def run(self):
-        r = self.client.get(
-            f"{self.target}/rest/api/latest/projectCategory"
-        )
-
-        if r.status_code == 200 and '"name"' in r.text:
-            print(Style.GREEN("[+] Unauthenticated project categories accessible"))
-            return True
-
-        return False
+        pass
